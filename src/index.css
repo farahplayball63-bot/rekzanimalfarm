@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Periwinkle & Cornflower Blue Third Accent Color Utilities */
+  .text-periwinkle {
+    color: #9bb2fd;
+  }
+  .text-periwinkle-light {
+    color: #c7d2fe;
+  }
+  .bg-periwinkle-subtle {
+    background-color: rgba(123, 146, 229, 0.15);
+  }
+  .bg-periwinkle-glow {
+    background-color: rgba(129, 140, 248, 0.25);
+  }
+  .border-periwinkle {
+    border-color: rgba(155, 178, 253, 0.4);
+  }
+  .border-periwinkle-strong {
+    border-color: rgba(155, 178, 253, 0.7);
+  }
+  /* Enhanced blue accent utilities (used across header and CTA elements) */
+  .text-accent-blue { color: #3b82f6; }
+  .text-accent-blue-light { color: #60a5fa; }
+  .bg-accent-blue { background-color: #3b82f6; }
+  .bg-accent-blue-grad { background-image: linear-gradient(90deg,#3b82f6,#2563eb); }
+  .border-accent-blue { border-color: rgba(59,130,246,0.5); }
+  .bg-accent-blue-subtle { background-color: rgba(59,130,246,0.08); }
+}

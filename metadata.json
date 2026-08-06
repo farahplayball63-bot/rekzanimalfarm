@@ -1,0 +1,6 @@
+{
+  "name": "Rezk Farm - Premium Livestock & Agriculture",
+  "description": "Premier sustainable agriculture and livestock farm specializing in local cattle, Sahelian & Djallonke sheep, animal fattening, and farm consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
